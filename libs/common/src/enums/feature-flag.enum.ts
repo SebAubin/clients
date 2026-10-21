@@ -88,6 +88,7 @@ export enum FeatureFlag {
   FedRampGovRegion = "fedramp-gov-region",
   ManagedDeviceFramework = "pm-27719-managed-device-framework",
   PM30935_FlightRecorderTsLogging = "pm-30935-flight-recorder-ts-logging",
+  PM31844_LongLivedSdkClient = "pm-31844-long-lived-sdk-client",
 
   /* Secrets Manager */
   SecretVersioning = "sm-1587-secrets-versioning",
@@ -189,6 +190,7 @@ export const DefaultFeatureFlagValue = {
   [FeatureFlag.FedRampGovRegion]: FALSE,
   [FeatureFlag.ManagedDeviceFramework]: FALSE,
   [FeatureFlag.PM30935_FlightRecorderTsLogging]: FALSE,
+  [FeatureFlag.PM31844_LongLivedSdkClient]: FALSE,
 
   /* Secrets Manager */
   [FeatureFlag.SecretVersioning]: FALSE,
