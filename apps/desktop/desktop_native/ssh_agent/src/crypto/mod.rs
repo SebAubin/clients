@@ -8,9 +8,9 @@
 //! - Ed25519
 //! - ECDSA
 //! - RSA
-//! - ML-DSA-44 + Ed25519 (`ssh-mldsa44-ed25519@openssh.com`), a composite signature whose
+//! - ML-DSA-44 + Ed25519 (`ssh-mldsa44-ed25519`), a composite signature whose
 //!   post-quantum and classic halves must both verify
-//!   (<https://www.ietf.org/archive/id/draft-miller-sshm-composite-sigs-01.html>)
+//!   (<https://www.ietf.org/archive/id/draft-ietf-sshm-composite-sigs-01.html>)
 
 use std::fmt;
 

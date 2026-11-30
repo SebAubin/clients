@@ -935,7 +935,7 @@ async fn test_sign_request_mldsa44_ed25519_produces_verifiable_signature() {
     assert_eq!(response[0], 14, "expected SIGN_RESPONSE type byte");
     assert_eq!(
         parse_sign_response_algorithm(&response),
-        "ssh-mldsa44-ed25519@openssh.com",
+        "ssh-mldsa44-ed25519",
         "expected composite algorithm in response"
     );
 

@@ -290,7 +290,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAE3NrLXRlc3RAZXhhbXBsZS5jb20BAgMEBQY=
 
         let data = SSHKeyData::from_private_key_pem(&pem, "k".into(), "id".into()).unwrap();
 
-        assert_eq!(data.public_key().alg(), "ssh-mldsa44-ed25519@openssh.com");
+        assert_eq!(data.public_key().alg(), "ssh-mldsa44-ed25519");
     }
 
     fn unparsed(pem: &str, name: &str) -> UnparsedSSHKeyData {

@@ -187,7 +187,7 @@ invalid_base64_data!!!
         SSHKeyData {
             private_key: PrivateKey::MlDsa44Ed25519(keypair),
             public_key: PublicKey {
-                alg: "ssh-mldsa44-ed25519@openssh.com".to_string(),
+                alg: "ssh-mldsa44-ed25519".to_string(),
                 blob: public_key_bytes,
             },
             name: "test-mldsa44-ed25519-key".to_string(),

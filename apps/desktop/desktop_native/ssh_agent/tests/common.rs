@@ -140,7 +140,7 @@ pub fn test_rsa_key_blob() -> Vec<u8> {
         .expect("RSA public key encoding should succeed")
 }
 
-/// Seed for the `ssh-mldsa44-ed25519@openssh.com` test key.
+/// Seed for the `ssh-mldsa44-ed25519` test key.
 ///
 /// Both halves of a composite private key are seeds, so a fixed 64-byte value yields a stable
 /// test key without a multi-kilobyte PEM literal.
