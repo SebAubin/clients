@@ -1246,8 +1246,6 @@ export class ServiceContainer {
       this.sdkService,
       this.stateProvider,
       this.i18nService,
-      this.unlockService,
-      this.lockService,
     );
   }
 
